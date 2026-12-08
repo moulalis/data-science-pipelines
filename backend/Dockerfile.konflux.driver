@@ -17,7 +17,7 @@ ARG SOURCE_CODE=.
 
 # Use ubi9/go-toolset as base image
 # UBI 10 — RHEL 10 has PQC crypto by default (no ubi-minimal-pqc / crypto-policies step).
-FROM registry.access.redhat.com/ubi10/go-toolset@sha256:e94c38ff4a099b755af60c73ac87198c613f369eb7f818d45c96fbc3f21047de as builder
+FROM registry.access.redhat.com/ubi10/go-toolset:1.26.10@sha256:e94c38ff4a099b755af60c73ac87198c613f369eb7f818d45c96fbc3f21047de as builder
 
 
 ## Build args to be used at this step
